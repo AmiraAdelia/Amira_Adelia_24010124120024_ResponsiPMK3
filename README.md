@@ -1,0 +1,2 @@
+# Amira_Adelia_24010124120024_ResponsiPMK3
+Responsi Praktikum Matematika Komputasi Kelas D
